@@ -7,10 +7,9 @@
 <pre id="out"></pre>
 <script>
 function gen(){
-  const wv = document.getElementByDocument ? '' : document.getElementById('proxy').value
-  const url = w.replace(/\/$/,'')
-    + '/?u=' + encodeURIComponent(document.getElementById('u').value)
-    + '&w=' + encodeURIComponent(document.getElementById('w').value);
+  var base = document.getElementById('proxy').value.replace(/\/$/, '');
+  var url = base + '/?u=' + encodeURIComponent(document.getElementById('u').value)
+                  + '&w=' + encodeURIComponent(document.getElementById('w').value);
   document.getElementById('out').textContent = 'loadstring(game:HttpGet("' + url + '"))()';
 }
 </script>
